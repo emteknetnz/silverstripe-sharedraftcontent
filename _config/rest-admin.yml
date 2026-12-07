@@ -1,0 +1,9 @@
+---
+Name: sharedraftcontent-rest-admin
+---
+SilverStripe\Admin\Api\ActionRegistry:
+  actions:
+    - name: share-draft-link
+      classes: [SilverStripe\CMS\Model\SiteTree]
+      can: canView
+      handler: SilverStripe\ShareDraftContent\Api\ShareDraftLinkHandler
